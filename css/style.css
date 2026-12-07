@@ -520,6 +520,14 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .article .byline { font-size: 0.88rem; color: var(--ink-faint); margin-top: 30px; }
 .article .ending h2 { border-top: none; }
 
+/* 延伸阅读区块 */
+.related { margin-top: 46px; padding-top: 28px; border-top: 1px solid var(--line-soft); }
+.related h2 { font-size: 1.4rem; margin: 0 0 8px; }
+.related p { color: var(--ink-faint); font-size: 0.95rem; margin-bottom: 14px; }
+.related ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.related ul li { color: var(--ink-soft); font-size: 0.98rem; }
+.related a { color: var(--gold); }
+
 @media (max-width: 720px) {
   .toc ol { columns: 1; }
   .article-hero { padding: 78px 0 44px; }
